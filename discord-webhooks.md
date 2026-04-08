@@ -11,3 +11,9 @@ announcements:
   discord:
     enabled: true
     webhook-url: "YOUR_WEBHOOK_URL_HERE"
+4. Run /pwreload in-game.
+```
+Events Sent:
+Warp Creation (Green embed)
+Warp Deletion (Red embed)
+Teleport Notices (Blue embed)
